@@ -16,20 +16,27 @@
         <div class="text-form">
             <h1>This is not a real online service! You know you need something like this in your life to help you realize your deepest dreams.Sign up now to get started.</h1>
             <h1>You know you want to.</h1>
-            <h1>Lets do this!</h1>
+            <h1 id="lets-go">Lets do this!</h1>
 
             <form>
-                <label for="first-name">FIRST NAME</label>
-                <input type="text" />
+            <div class="widegets">
+            <div class="widegets-left">
+                    <label for="first-name">FIRST NAME</label>
+                    <input type="text" name="first-name" id="first-name">
 
-                <label for="last-name">LAST NAME</label>
-                <input type="text" name="" id="" />
 
-                <label for="password">PASSWORD</label>
-                <input type="password" name="password" id="password">
+                    <label for="last-name">LAST NAME</label>
+                    <input type="text" name="last-name" id="last-name" />
+            </div>
 
-                <label for="con-password"></label>
-                <input type="password" name="con-password" id="con-password">
+            <div class="widegets-right">
+                    <label for="password">PASSWORD</label>
+                    <input type="password" name="password" id="password">
+
+                    <label for="conf-password">CONFIRM PASSWORD</label>
+                    <input type="password" name="conf-password" id="conf-password">
+            </div>
+        </div>
 
                 <button>Create Account</button>
                 <p>Already have an account? <a href="_blank">Log in</a></p>
