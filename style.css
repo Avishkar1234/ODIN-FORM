@@ -1,11 +1,20 @@
+@font-face {
+    font-family: 'Norse Bold';  /* the name you’ll use in font-family */
+    src: url('Norse-Bold.otf') format('opentype');
+    font-weight: normal;
+    font-style: normal;
+}
+
 body{
     font-size: 10px;
-    font-family: url(Norse-Bold.otf);
+    font-family: 'Norse Bold';
+    margin: 0px;
 }
 
 .container{
     display: flex;
-    margin-top: 200px;
+    flex: 1;
+    height: 100vh;
 }
 
 .text-form{
@@ -13,11 +22,7 @@ body{
     padding: 10px;
 }
 
-.widgets-left{
-    display: flex;
-}
-
-.widgets-right{
+.widgets-left, .widgets-right{
     display: flex;
 }
 
@@ -25,6 +30,32 @@ img{
     width: 35vw;
     height: 100vh;
 }
+
+.logo{
+    position: absolute;
+    width: 35vw;
+    height: 125px;
+    top: 20%;
+    background-color: rgba(25, 25, 25, 0.6);
+}
+
+#odin-logo{
+    position: absolute;
+    left: 25%;
+    height: 125px;
+    width: 95px;
+}
+
+.logo-text{
+    position: relative;
+    top: 30%;
+    left: 50%;
+    font-size: 3rem;
+    color: whitesmoke;
+    font-weight: 700;
+
+}
+
 
 #lets-go{
     margin-top: 60px;
