@@ -149,3 +149,15 @@ input.validate{
     box-shadow: inset 0px 0px 2px 0px;
     border-radius: 5px;
 }
+
+#footer{
+    color: whitesmoke;
+    position: absolute;
+    bottom: 0px;
+    left: 10%;
+}
+
+.credit{
+    color: whitesmoke;
+    text-decoration: underline;
+}
