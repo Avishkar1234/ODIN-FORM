@@ -137,3 +137,15 @@ input:focus {
     border-radius: 5px;
     outline: none;
 }
+
+input.validate{
+    border: 1px solid red;
+    box-shadow: inset 0px 0px 2px 0px;
+    border-radius: 5px;
+}
+
+.validate:valid{
+    border: 1px solid green;
+    box-shadow: inset 0px 0px 2px 0px;
+    border-radius: 5px;
+}
